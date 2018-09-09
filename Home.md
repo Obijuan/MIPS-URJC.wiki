@@ -2,7 +2,7 @@
 
 (TODO)
 
-| Procesador | Enlace |
+| Nombre | Descripción |
 |------------|--------|
-| MU-0       | [MU-0]() |
+|   [MU-0]()     | TODO |
 
