@@ -14,3 +14,8 @@
 
 ![](https://github.com/Obijuan/MIPS-URJC/raw/master/wiki/MU-1/Instrucciones-I.png)
 
+# Notas
+```asm
+ori $1, $0, 0xff
+```
+
