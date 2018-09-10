@@ -9,3 +9,8 @@
 * Pulsador para seleccionar entre ver el PC / R1 (para depuración)
 * Detección de instrucción incorrecta
 * Detección de programa finalizado
+
+# Instrucciones
+
+![](https://github.com/Obijuan/MIPS-URJC/raw/master/wiki/MU-1/Instrucciones-I.png)
+
