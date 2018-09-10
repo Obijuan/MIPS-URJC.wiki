@@ -1,6 +1,6 @@
 # Especificaciones
 
-* Memoria de programa de 8 palabras
+* Memoria de programa de 4 palabras
 * Instrucciones:
   * NOP
   * ori $1, $0, 0xFF --> Limitada. Equivalente a un li.b. El registro de origen sólo puede ser $0
