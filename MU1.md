@@ -18,4 +18,8 @@
 ```asm
 ori $1, $0, 0xff
 ```
-
+* Instrucción en código máquina: 340100FF:  001101 00000 00001   0000 0000 1111 1111
+  * Opcode: 001101
+  * rs: 00000.  Registro 0
+  * rt: 00001.  Registro 1
+  * Inm: 0xFF
