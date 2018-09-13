@@ -11,7 +11,7 @@ Aprender arquitectura de ordenadores y programación en ensamblador con un proce
 * Compatible con el formato de instrucciones del MIPS R3000
 * Memoria de programa de 8 palabras (puede tener más, pero en MU-0 se fija a 8 para fines didácticos)
 * Contador de programa de 3 bits, para direccionar esta memoria
-* Instrucciones: NOP, BREAK, ADD, ADDIU, SUB, LW, SW, AND, OR, BEQ, J
+* Instrucciones: NOP, BREAK, ADD, ADDIU, SUB, LW, SW, AND, OR, XOR, BEQ, BEQ,  J
 * 4 registros de 8 bits: $0, $1, $2, $3
 * Ejecución de instrucciones paso a paso
 * Selección del registro a visualizar en los LEDs
@@ -25,6 +25,6 @@ Aprender arquitectura de ordenadores y programación en ensamblador con un proce
 - [x] Reset del biestable para visualizar secuencia al terminar programa (que siempre salga la secuencia)
 - [x] Ejecución paso a paso con salida en LEDs en orden 7 -> 0
 - [x] Detección de alcanzado final de programa
-- [ ] Instrucción xor
+- [x] Instrucción xor
 - [ ] Componente Mu-0 para usar en nuestros diseños
 
