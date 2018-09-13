@@ -1,3 +1,5 @@
+![](https://github.com/Obijuan/MIPS-URJC/raw/master/wiki/MU-0/Intro-01.png)
+
 # Descripción
 
 El **MU-0** es un procesador MIPS ultra-minimalista, que se sintetiza en FPGAs libres, desarrollado en la Universidad Rey Juan Carlos. Es el primero de la familia MU, y por eso es deliberadamente pequeño. Está pensado para cargarse en la placa Icezum Alhambra, y usar sus 8 LEDs y dos pulsadores para la depuración y ejecución paso a paso 
