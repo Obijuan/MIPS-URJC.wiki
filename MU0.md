@@ -28,5 +28,8 @@ Aprender arquitectura de ordenadores y programación en ensamblador con un proce
 - [x] Ejecución paso a paso con salida en LEDs en orden 7 -> 0
 - [x] Detección de alcanzado final de programa
 - [x] Instrucción xor
-- [ ] Componente Mu-0 para usar en nuestros diseños
+- [x] Componente Mu-0 para usar en nuestros diseños
 
+# Ejemplo
+
+![](https://github.com/Obijuan/MIPS-URJC/raw/master/wiki/MU-0/Intro-02.png)
