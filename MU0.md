@@ -21,10 +21,10 @@ Aprender arquitectura de ordenadores y programación en ensamblador con un proce
 # TODO...
 
 - [x] Ejemplo de fibonacci en modo automático: vídeo
-- [ ] Instrucción bne
+- [x] Instrucción bne
+- [x] Reset del biestable para visualizar secuencia al terminar programa (que siempre salga la secuencia)
+- [x] Ejecución paso a paso con salida en LEDs en orden 7 -> 0
 - [ ] Instrucción xor
-- [ ] Ejecución paso a paso con salida en LEDs en orden 7 -> 0
 - [ ] Detección de alcanzado final de programa
-- [ ] Reset del biestable para visualizar secuencia al terminar programa (que siempre salga la secuencia)
 - [ ] Componente Mu-0 para usar en nuestros diseños
 
