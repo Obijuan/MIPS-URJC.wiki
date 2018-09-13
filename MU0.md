@@ -24,7 +24,7 @@ Aprender arquitectura de ordenadores y programación en ensamblador con un proce
 - [x] Instrucción bne
 - [x] Reset del biestable para visualizar secuencia al terminar programa (que siempre salga la secuencia)
 - [x] Ejecución paso a paso con salida en LEDs en orden 7 -> 0
+- [x] Detección de alcanzado final de programa
 - [ ] Instrucción xor
-- [ ] Detección de alcanzado final de programa
 - [ ] Componente Mu-0 para usar en nuestros diseños
 
