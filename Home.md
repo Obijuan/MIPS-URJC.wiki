@@ -2,7 +2,7 @@
 
 # Descripción
 
-El **MU-0** es un procesador MIPS ultra-minimalista, que se sintetiza en FPGAs libres, desarrollado en la Universidad Rey Juan Carlos. Es el primero de la familia MU, y por eso es deliberadamente pequeño. Está pensado para cargarse en la placa [Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki), y usar sus **8 LEDs** y **dos pulsadores** para la **depuración** y **ejecución paso a paso** 
+El **MU-0** es un procesador MIPS ultra-minimalista, que se sintetiza en **FPGAs libres**, desarrollado en la [ETSI de Telecomunicación](https://www.urjc.es/universidad/facultades/escuela-tecnica-superior-de-ingenieria-de-las-telecomunicaciones/content/etsit-escuela-tecnica-superior-de-ingenieria-de-telecomunicacion) de la Universidad Rey Juan Carlos]. Es el primero de la familia MU, y por eso es deliberadamente pequeño. Está pensado para cargarse en la placa [Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki), y usar sus **8 LEDs** y **dos pulsadores** para la **depuración** y **ejecución paso a paso** 
 
 # Objetivos
 
