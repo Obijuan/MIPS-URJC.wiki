@@ -28,7 +28,11 @@ Aprender **arquitectura de ordenadores** y **programación en ensamblador** con 
 
 # Un vistazo rápido
 
-## Paso 1: Circuito en Icestudio
+## Paso 1: Simulador MARs
+
+(TODO)
+
+## Paso 2: Circuito en Icestudio
 
 ![](https://github.com/Obijuan/MIPS-URJC/raw/master/wiki/MU-0/Intro-02.png)
 
