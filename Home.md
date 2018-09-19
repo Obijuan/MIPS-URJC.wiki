@@ -22,8 +22,26 @@ Aprender **arquitectura de ordenadores** y **programación en ensamblador** con 
 * Selección del modo de depuración: PC / Registros
 * Compatible con el [simulador MARS](https://github.com/Obijuan/URJC-Gsyc-2018-2019-Arquitectura-Computadores/wiki/Simulador-MARS)
 
-# Ejemplo
+# La placa Icezum Alhambra
+
+(TODO)
+
+# Un vistazo rápido
+
+## Paso 1: Circuito en Icestudio
 
 ![](https://github.com/Obijuan/MIPS-URJC/raw/master/wiki/MU-0/Intro-02.png)
 
+## Paso 2: Sintetizar y cargar
 
+(TODO)
+
+## Paso 3: Ejecutar
+
+(TODO)
+
+# Autores
+
+# Licencia
+
+# Enlaces
