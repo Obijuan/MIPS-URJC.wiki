@@ -20,16 +20,6 @@ Aprender **arquitectura de ordenadores** y **programación en ensamblador** con 
 * Selección del modo de depuración: PC / Registros
 * Compatible con el [simulador MARS](https://github.com/Obijuan/URJC-Gsyc-2018-2019-Arquitectura-Computadores/wiki/Simulador-MARS)
 
-# TODO...
-
-- [x] Ejemplo de fibonacci en modo automático: vídeo
-- [x] Instrucción bne
-- [x] Reset del biestable para visualizar secuencia al terminar programa (que siempre salga la secuencia)
-- [x] Ejecución paso a paso con salida en LEDs en orden 7 -> 0
-- [x] Detección de alcanzado final de programa
-- [x] Instrucción xor
-- [x] Componente Mu-0 para usar en nuestros diseños
-
 # Ejemplo
 
 ![](https://github.com/Obijuan/MIPS-URJC/raw/master/wiki/MU-0/Intro-02.png)
