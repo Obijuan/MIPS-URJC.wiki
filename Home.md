@@ -24,7 +24,11 @@ Aprender **arquitectura de ordenadores** y **programación en ensamblador** con 
 
 # La placa Icezum Alhambra
 
-(TODO)
+La [Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki) es una placa educativa pequeña, libre, que usa la [FPGA](https://es.wikipedia.org/wiki/Field-programmable_gate_array) modelo **ICE40HX1K de Lattice**, que está soportada por **herramientas libres** (Por eso denotamos a este ecosistema como FPGAs libres)
+
+![](https://github.com/Obijuan/MIPS-URJC/raw/master/wiki/MU-0/intro-04.png)
+
+En el **MU-0** se usan los **dos botones** y los **8 LEDs** para la depuración. La placa se conecta al PC por **USB** para cargar el **procesador** junto con su **programa** en la **FPGA**
 
 # Un vistazo rápido
 
