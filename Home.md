@@ -6,7 +6,7 @@ El **MU-0** es un procesador MIPS ultra-minimalista, que se sintetiza en FPGAs l
 
 # Objetivos
 
-Aprender arquitectura de ordenadores y programación en ensamblador con un **procesador físico**, que podemos tocar con las manos, y con el que podemos construir nuestros robots y artefactos. El **MU-0** es la base para aprender, y a partir de él se crean otros (MU-1, MU-2...) con más recursos y que permitan el desarrollo de aplicaciones específicas: robots sigue-líneas, automatismos, etc.
+Aprender **arquitectura de ordenadores** y **programación en ensamblador** con un **procesador físico**, que podemos tocar con las manos, y con el que podemos construir nuestros robots y artefactos. El **MU-0** es la base para aprender, y a partir de él se crean otros (MU-1, MU-2...) con más recursos y que permitan el desarrollo de aplicaciones específicas: robots sigue-líneas, automatismos, etc.
 
 # Especificaciones del MU-0
 
